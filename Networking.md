@@ -33,6 +33,7 @@ If you have a TCP send buffer of 16MB, but the send window is only 1MB, TCP can 
 In summary, the send buffer is a storage mechanism for data waiting to be sent, while the send window governs how much data can be sent and unacknowledged at any moment, based on network and receiver conditions.
 
 
+While you cannot directly set the TCP send window to a specific value, you can adjust various parameters that influence the send window, such as the send buffer size, congestion control algorithm, window scaling, and advertised window settings. By tuning these, you can influence how much data is allowed to be sent based on network conditions and receiver capabilities.
 
 
 # Conclusion
