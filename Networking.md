@@ -10,7 +10,17 @@ sysctl net.ipv4.tcp_rmem  # Receive buffer sizes
 
 sysctl net.ipv4.tcp_wmem  # Send buffer sizes
 
+
 ![image](https://github.com/user-attachments/assets/0f905e64-ca8d-4e9a-a83c-aee7d4f23435)
+
+- RHEL statistic for TCP send window
+
+ss -i
+
+netstat -tn
+
+![image](https://github.com/user-attachments/assets/bc620b01-160a-4965-b6b3-d65bfccbf207)
+
 
 
 Conclusion
